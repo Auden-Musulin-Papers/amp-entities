@@ -8311,5 +8311,163 @@
     "part_of": [],
     "revised": false,
     "needs_review": false
+  },
+  "531": {
+    "id": 531,
+    "order": "177.00000000000000000000",
+    "name": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+    "amp_id": "amp_event_id_531",
+    "place_of_event": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23363,
+        "value": "meeting",
+        "color": "dark-blue"
+      }
+    ],
+    "start_date": "1967-01-24",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 817,
+        "value": "person_event__817",
+        "order": "413.00000000000000000000"
+      },
+      {
+        "id": 818,
+        "value": "person_event__818",
+        "order": "414.00000000000000000000"
+      },
+      {
+        "id": 819,
+        "value": "person_event__819",
+        "order": "415.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1967-02-03",
+    "evidence": null,
+    "has_sub_type": {
+      "id": 23673,
+      "value": "private",
+      "color": "dark-green"
+    },
+    "status": {
+      "id": 12194,
+      "value": "happened",
+      "color": "dark-green"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": true,
+    "needs_review": true
+  },
+  "532": {
+    "id": 532,
+    "order": "178.00000000000000000000",
+    "name": "Arrival Christa Kurka and Hugo Kurka in New York City from Vienna 1967-01-24",
+    "amp_id": "amp_event_id_532",
+    "place_of_event": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23369,
+        "value": "travel",
+        "color": "cyan"
+      }
+    ],
+    "start_date": "1967-01-24",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 820,
+        "value": "person_event__820",
+        "order": "416.00000000000000000000"
+      },
+      {
+        "id": 821,
+        "value": "person_event__821",
+        "order": "417.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1967-01-24",
+    "evidence": {
+      "id": 12189,
+      "value": "internal",
+      "color": "blue"
+    },
+    "has_sub_type": null,
+    "status": {
+      "id": 12192,
+      "value": "planned",
+      "color": "dark-yellow"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": true,
+    "needs_review": false
+  },
+  "533": {
+    "id": 533,
+    "order": "179.00000000000000000000",
+    "name": "Arrival Christa Kurka and Hugo Kurka in Vienna from New York City 1967-02-15",
+    "amp_id": "amp_event_id_533",
+    "place_of_event": [
+      {
+        "id": 1,
+        "value": "Vienna",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23369,
+        "value": "travel",
+        "color": "cyan"
+      }
+    ],
+    "start_date": "1967-02-15",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 822,
+        "value": "person_event__822",
+        "order": "418.00000000000000000000"
+      },
+      {
+        "id": 823,
+        "value": "person_event__823",
+        "order": "419.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1967-02-15",
+    "evidence": {
+      "id": 12189,
+      "value": "internal",
+      "color": "blue"
+    },
+    "has_sub_type": null,
+    "status": {
+      "id": 12192,
+      "value": "planned",
+      "color": "dark-yellow"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": true,
+    "needs_review": false
   }
 }

@@ -9412,5 +9412,187 @@
         "order": "28.00000000000000000000"
       }
     ]
+  },
+  "817": {
+    "id": 817,
+    "order": "413.00000000000000000000",
+    "amp_id": "person_event__817",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 531,
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "order": "177.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "818": {
+    "id": 818,
+    "order": "414.00000000000000000000",
+    "amp_id": "person_event__818",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 531,
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "order": "177.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "819": {
+    "id": 819,
+    "order": "415.00000000000000000000",
+    "amp_id": "person_event__819",
+    "source": [
+      {
+        "id": 240,
+        "value": "Kurka, Christa",
+        "order": "238.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 531,
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "order": "177.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "820": {
+    "id": 820,
+    "order": "416.00000000000000000000",
+    "amp_id": "person_event__820",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 532,
+        "value": "Arrival Christa Kurka and Hugo Kurka in New York City from Vienna 1967-01-24",
+        "order": "178.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "821": {
+    "id": 821,
+    "order": "417.00000000000000000000",
+    "amp_id": "person_event__821",
+    "source": [
+      {
+        "id": 240,
+        "value": "Kurka, Christa",
+        "order": "238.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 532,
+        "value": "Arrival Christa Kurka and Hugo Kurka in New York City from Vienna 1967-01-24",
+        "order": "178.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "822": {
+    "id": 822,
+    "order": "418.00000000000000000000",
+    "amp_id": "person_event__822",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 533,
+        "value": "Arrival Christa Kurka and Hugo Kurka in Vienna from New York City 1967-02-15",
+        "order": "179.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "823": {
+    "id": 823,
+    "order": "419.00000000000000000000",
+    "amp_id": "person_event__823",
+    "source": [
+      {
+        "id": 240,
+        "value": "Kurka, Christa",
+        "order": "238.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 533,
+        "value": "Arrival Christa Kurka and Hugo Kurka in Vienna from New York City 1967-02-15",
+        "order": "179.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
   }
 }
