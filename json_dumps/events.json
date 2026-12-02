@@ -8269,5 +8269,47 @@
     "part_of": [],
     "revised": false,
     "needs_review": false
+  },
+  "530": {
+    "id": 530,
+    "order": "176.00000000000000000000",
+    "name": "Journey W. H. Auden to Iceland 1964-04-07--1964-04-16",
+    "amp_id": "amp_event_id_530",
+    "place_of_event": [
+      {
+        "id": 391,
+        "value": "Iceland",
+        "order": "389.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23369,
+        "value": "travel",
+        "color": "cyan"
+      }
+    ],
+    "start_date": "1964-04-07",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 816,
+        "value": "person_event__816",
+        "order": "412.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1964-04-16",
+    "evidence": null,
+    "has_sub_type": null,
+    "status": {
+      "id": 12194,
+      "value": "happened",
+      "color": "dark-green"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": false,
+    "needs_review": false
   }
 }

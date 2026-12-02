@@ -160,6 +160,16 @@
         "id": 255,
         "value": "relationship_person_id__255",
         "order": "249.00000000000000000000"
+      },
+      {
+        "id": 718,
+        "value": "relationship_person_id__718",
+        "order": "395.00000000000000000000"
+      },
+      {
+        "id": 723,
+        "value": "relationship_person_id__723",
+        "order": "400.00000000000000000000"
       }
     ],
     "URI": ""
@@ -343,6 +353,16 @@
         "id": 251,
         "value": "relationship_person_id__251",
         "order": "245.00000000000000000000"
+      },
+      {
+        "id": 717,
+        "value": "relationship_person_id__717",
+        "order": "394.00000000000000000000"
+      },
+      {
+        "id": 721,
+        "value": "relationship_person_id__721",
+        "order": "398.00000000000000000000"
       }
     ],
     "URI": ""
@@ -1341,6 +1361,16 @@
         "id": 637,
         "value": "relationship_person_id__637",
         "order": "377.00000000000000000000"
+      },
+      {
+        "id": 715,
+        "value": "relationship_person_id__715",
+        "order": "392.00000000000000000000"
+      },
+      {
+        "id": 716,
+        "value": "relationship_person_id__716",
+        "order": "393.00000000000000000000"
       }
     ],
     "URI": ""
@@ -3428,6 +3458,16 @@
         "id": 811,
         "value": "123 York Street",
         "order": "483.00000000000000000000"
+      },
+      {
+        "id": 812,
+        "value": "Gramercy Park",
+        "order": "484.00000000000000000000"
+      },
+      {
+        "id": 813,
+        "value": "Landstraßer Hauptstraße 14",
+        "order": "485.00000000000000000000"
       }
     ],
     "person_place": [],
@@ -5920,6 +5960,11 @@
         "id": 815,
         "value": "person_event__815",
         "order": "411.00000000000000000000"
+      },
+      {
+        "id": 816,
+        "value": "person_event__816",
+        "order": "412.00000000000000000000"
       }
     ],
     "org_event": [
@@ -6966,6 +7011,11 @@
         "id": 278,
         "value": "relationship_place_id__278",
         "order": "87.00000000000000000000"
+      },
+      {
+        "id": 314,
+        "value": "relationship_place_id__314",
+        "order": "91.00000000000000000000"
       }
     ],
     "person_event": [],
@@ -7908,6 +7958,66 @@
       }
     ],
     "person_person": [],
+    "URI": ""
+  },
+  "151": {
+    "id": 151,
+    "order": "54.00000000000000000000",
+    "name": "is_niece_of",
+    "has_broader": [
+      {
+        "id": 2,
+        "value": "is_related_to",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "inverse": "is_uncle_of",
+    "amp_id": "relation_type__151",
+    "literary_works": [],
+    "places": [],
+    "person_place": [],
+    "person_event": [],
+    "org_event": [],
+    "has_label": "",
+    "has_label_inverse": "",
+    "person_org": [],
+    "person_person": [
+      {
+        "id": 719,
+        "value": "relationship_person_id__719",
+        "order": "396.00000000000000000000"
+      }
+    ],
+    "URI": ""
+  },
+  "152": {
+    "id": 152,
+    "order": "55.00000000000000000000",
+    "name": "is_uncle_of",
+    "has_broader": [
+      {
+        "id": 2,
+        "value": "is_related_to",
+        "order": "2.00000000000000000000"
+      }
+    ],
+    "inverse": "is_niece_of",
+    "amp_id": "relation_type__152",
+    "literary_works": [],
+    "places": [],
+    "person_place": [],
+    "person_event": [],
+    "org_event": [],
+    "has_label": "",
+    "has_label_inverse": "",
+    "person_org": [],
+    "person_person": [
+      {
+        "id": 720,
+        "value": "relationship_person_id__720",
+        "order": "397.00000000000000000000"
+      }
+    ],
     "URI": ""
   }
 }

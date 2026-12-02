@@ -13520,5 +13520,253 @@
     "has_date": null,
     "is_review_of": [],
     "has_external_url": ""
+  },
+  "575": {
+    "id": 575,
+    "order": "306.00000000000000000000",
+    "name": "Elective Affinities",
+    "lit_work_id": "lit_work_id_575",
+    "is_written_by": [
+      {
+        "id": 11,
+        "value": "Goethe, Johann Wolfgang von",
+        "order": "11.00000000000000000000"
+      },
+      {
+        "id": 157,
+        "value": "Mayer, Elizabeth",
+        "order": "156.00000000000000000000"
+      },
+      {
+        "id": 841,
+        "value": "Bogan, Louise",
+        "order": "447.00000000000000000000"
+      }
+    ],
+    "is_linked_with": "",
+    "has_year": "1963",
+    "type": [
+      {
+        "id": 6663,
+        "value": "novel",
+        "color": "dark-blue"
+      },
+      {
+        "id": 9993,
+        "value": "translation",
+        "color": "dark-orange"
+      }
+    ],
+    "version_of": [],
+    "language": [
+      {
+        "id": 6678,
+        "value": "en",
+        "color": "light-red"
+      }
+    ],
+    "relation_types": [],
+    "is_part_of": [],
+    "FRBR_level": null,
+    "Comments": "",
+    "has_publisher": [
+      {
+        "id": 522,
+        "value": "Regnery Publishing",
+        "order": "213.00000000000000000000"
+      }
+    ],
+    "has_date": null,
+    "is_review_of": [],
+    "has_external_url": ""
+  },
+  "576": {
+    "id": 576,
+    "order": "307.00000000000000000000",
+    "name": "Tosca",
+    "lit_work_id": "lit_work_id_576",
+    "is_written_by": [
+      {
+        "id": 844,
+        "value": "Puccini, Giacomo",
+        "order": "449.00000000000000000000"
+      },
+      {
+        "id": 845,
+        "value": "Giacosa, Giuseppe",
+        "order": "450.00000000000000000000"
+      },
+      {
+        "id": 846,
+        "value": "Illica, Luigi",
+        "order": "451.00000000000000000000"
+      }
+    ],
+    "is_linked_with": "",
+    "has_year": "1898",
+    "type": [
+      {
+        "id": 6665,
+        "value": "opera",
+        "color": "dark-gray"
+      }
+    ],
+    "version_of": [],
+    "language": [
+      {
+        "id": 6680,
+        "value": "it",
+        "color": "green"
+      }
+    ],
+    "relation_types": [],
+    "is_part_of": [],
+    "FRBR_level": null,
+    "Comments": "",
+    "has_publisher": [],
+    "has_date": null,
+    "is_review_of": [],
+    "has_external_url": ""
+  },
+  "577": {
+    "id": 577,
+    "order": "308.00000000000000000000",
+    "name": "Iceland Revisited",
+    "lit_work_id": "lit_work_id_577",
+    "is_written_by": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "is_linked_with": "",
+    "has_year": "1964",
+    "type": [
+      {
+        "id": 6664,
+        "value": "poem",
+        "color": "red"
+      }
+    ],
+    "version_of": [],
+    "language": [
+      {
+        "id": 6678,
+        "value": "en",
+        "color": "light-red"
+      }
+    ],
+    "relation_types": [],
+    "is_part_of": [
+      {
+        "id": 134,
+        "value": "About the House",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "FRBR_level": null,
+    "Comments": "sent to Elizabeth Mayer on 23 April 1964 (Mendelson, Poems II, 1010); typescript in Berg Collection",
+    "has_publisher": [],
+    "has_date": null,
+    "is_review_of": [],
+    "has_external_url": ""
+  },
+  "578": {
+    "id": 578,
+    "order": "309.00000000000000000000",
+    "name": "Lines for Elizabeth Mayer",
+    "lit_work_id": "lit_work_id_578",
+    "is_written_by": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "is_linked_with": "",
+    "has_year": "1964",
+    "type": [
+      {
+        "id": 6664,
+        "value": "poem",
+        "color": "red"
+      }
+    ],
+    "version_of": [],
+    "language": [
+      {
+        "id": 6678,
+        "value": "en",
+        "color": "light-red"
+      },
+      {
+        "id": 6679,
+        "value": "de",
+        "color": "blue"
+      }
+    ],
+    "relation_types": [],
+    "is_part_of": [
+      {
+        "id": 134,
+        "value": "About the House",
+        "order": "133.00000000000000000000"
+      }
+    ],
+    "FRBR_level": null,
+    "Comments": "written April 1964, dedicated to Mayer on the occasion of her 80th birthday (Mendelson, Poems II, 1014)",
+    "has_publisher": [],
+    "has_date": null,
+    "is_review_of": [],
+    "has_external_url": ""
+  },
+  "579": {
+    "id": 579,
+    "order": "310.00000000000000000000",
+    "name": "Shakespeares Welttheater",
+    "lit_work_id": "lit_work_id_579",
+    "is_written_by": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "is_linked_with": "",
+    "has_year": "1964",
+    "type": [
+      {
+        "id": 14139,
+        "value": "essay",
+        "color": "purple"
+      }
+    ],
+    "version_of": [],
+    "language": [
+      {
+        "id": 6679,
+        "value": "de",
+        "color": "blue"
+      }
+    ],
+    "relation_types": [],
+    "is_part_of": [],
+    "FRBR_level": {
+      "id": 9869,
+      "value": "expression",
+      "color": "dark-red"
+    },
+    "Comments": "published in Merkur, vol. 18, April 1964",
+    "has_publisher": [
+      {
+        "id": 524,
+        "value": "Merkur",
+        "order": "215.00000000000000000000"
+      }
+    ],
+    "has_date": null,
+    "is_review_of": [],
+    "has_external_url": ""
   }
 }

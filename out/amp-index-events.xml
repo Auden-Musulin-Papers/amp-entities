@@ -3108,6 +3108,19 @@ for any purpose, even commercially.</p>
                      </place>
                   </listPlace>
                </event>
+               <event xml:id="amp_event_id_530" notBefore-iso="1964-04-07" notAfter-iso="1964-04-16" type="travel">
+                  <label>Journey W. H. Auden to Iceland 1964-04-07--1964-04-16</label>
+                  <listPerson>
+                     <person sameAs="amp_person_1" role="is_activeparticipant_in">
+                        <persName>Auden, W. H.</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place sameAs="amp_place_id_391" type="location" subtype="is_event_location">
+                        <placeName>Iceland</placeName>
+                     </place>
+                  </listPlace>
+               </event>
             </listEvent>
          </div>
       </body>

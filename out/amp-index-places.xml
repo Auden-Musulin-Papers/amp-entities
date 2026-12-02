@@ -6435,6 +6435,24 @@ for any purpose, even commercially.</p>
                   </location>
                   <note/>
                </place>
+               <place xml:id="amp_place_id_812">
+                  <placeName>Gramercy Park</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_28">New York City</placeName>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/5119005/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q49494998</idno>
+                  <note/>
+               </place>
+               <place xml:id="amp_place_id_813">
+                  <placeName>Landstraßer Hauptstraße 14</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_156">Landstraße</placeName>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q28922943</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/1068845015</idno>
+                  <note/>
+               </place>
             </listPlace>
          </div>
       </body>

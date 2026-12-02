@@ -516,6 +516,11 @@
         "id": 344,
         "value": "Paul Bachmann law firm",
         "order": "165.00000000000000000000"
+      },
+      {
+        "id": 525,
+        "value": "Schoellerbank",
+        "order": "216.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -1977,6 +1982,11 @@
         "id": 347,
         "value": "Berliner Bank",
         "order": "168.00000000000000000000"
+      },
+      {
+        "id": 524,
+        "value": "Merkur",
+        "order": "215.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -2649,6 +2659,16 @@
         "id": 514,
         "value": "Holt, Rinehart, and Winston",
         "order": "205.00000000000000000000"
+      },
+      {
+        "id": 521,
+        "value": "Goethe-Institut New York",
+        "order": "212.00000000000000000000"
+      },
+      {
+        "id": 523,
+        "value": "The Metropolitan Opera",
+        "order": "214.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -14139,6 +14159,11 @@
         "id": 84,
         "value": "United States Post Office Department",
         "order": "82.00000000000000000000"
+      },
+      {
+        "id": 522,
+        "value": "Regnery Publishing",
+        "order": "213.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -14223,6 +14248,11 @@
         "id": 74,
         "value": "Hauptpostamt 1040 (main post office 1040)",
         "order": "72.00000000000000000000"
+      },
+      {
+        "id": 526,
+        "value": "Embassy of Greece in Austria",
+        "order": "217.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -17654,7 +17684,13 @@
     "country_code": "",
     "place_type_class": "",
     "updated": false,
-    "events": [],
+    "events": [
+      {
+        "id": 530,
+        "value": "Journey W. H. Auden to Iceland 1964-04-07--1964-04-16",
+        "order": "176.00000000000000000000"
+      }
+    ],
     "alternative_link": "",
     "same_as": [],
     "person_place": [],
@@ -21660,6 +21696,90 @@
         "id": 313,
         "value": "relationship_place_id__313",
         "order": "90.00000000000000000000"
+      }
+    ],
+    "updated_geonames": false
+  },
+  "812": {
+    "id": 812,
+    "order": "484.00000000000000000000",
+    "name": "Gramercy Park",
+    "amp_id": "amp_place_id_812",
+    "geonames_id": "https://sws.geonames.org/5119005",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [],
+    "is_part_of": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q49494998",
+    "gnd": "",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [],
+    "updated_geonames": false
+  },
+  "813": {
+    "id": 813,
+    "order": "485.00000000000000000000",
+    "name": "Landstraßer Hauptstraße 14",
+    "amp_id": "amp_place_id_813",
+    "geonames_id": "",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [],
+    "is_part_of": [
+      {
+        "id": 156,
+        "value": "Landstraße",
+        "order": "156.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q28922943",
+    "gnd": "https://d-nb.info/gnd/1068845015",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [
+      {
+        "id": 314,
+        "value": "relationship_place_id__314",
+        "order": "91.00000000000000000000"
       }
     ],
     "updated_geonames": false

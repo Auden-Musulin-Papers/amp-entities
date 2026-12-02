@@ -2322,6 +2322,77 @@ for any purpose, even commercially.</p>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q10454562</idno>
                   <note/>
                </org>
+               <org xml:id="amp_organization_521">
+                  <orgName>Goethe-Institut New York</orgName>
+                  <desc>Was founded in year <date from-iso="1955-01-01">1955</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_28">New York City</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>40.71427, -74.00597</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q17101284</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_522">
+                  <orgName>Regnery Publishing</orgName>
+                  <desc>Was founded in year <date from-iso="1947-01-01">1947</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_306">Washington, D.C.</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>38.89511, -77.03637</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q3579498</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_523">
+                  <orgName>The Metropolitan Opera</orgName>
+                  <desc>Was founded in year <date from-iso="1880-01-01">1880</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_28">New York City</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>40.71427, -74.00597</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q10583424</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_524">
+                  <orgName>Merkur</orgName>
+                  <desc>Was founded in year <date from-iso="1947-01-01">1947</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_17">Berlin</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>52.52437, 13.41053</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q895736</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_525">
+                  <orgName>Schoellerbank</orgName>
+                  <desc>Was founded in year <date from-iso="1833-01-01">1833</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_1">Vienna</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>48.20849, 16.37208</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1807014</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_526">
+                  <orgName>Embassy of Greece in Austria</orgName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_308">Wieden</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>48.19198, 16.36714</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q54168824</idno>
+                  <note/>
+               </org>
             </listOrg>
          </div>
       </body>

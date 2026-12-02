@@ -5737,5 +5737,149 @@
     "person_org": [],
     "gnd": "https://d-nb.info/gnd/2117788-0",
     "URL": ""
+  },
+  "521": {
+    "id": 521,
+    "order": "212.00000000000000000000",
+    "name": "Goethe-Institut New York",
+    "wikidata": "https://www.wikidata.org/entity/Q17101284",
+    "amp_id": "amp_organization_521",
+    "founded_in_year": "1955",
+    "comments": "",
+    "location": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/1090627173",
+    "URL": ""
+  },
+  "522": {
+    "id": 522,
+    "order": "213.00000000000000000000",
+    "name": "Regnery Publishing",
+    "wikidata": "https://www.wikidata.org/entity/Q3579498",
+    "amp_id": "amp_organization_522",
+    "founded_in_year": "1947",
+    "comments": "",
+    "location": [
+      {
+        "id": 306,
+        "value": "Washington, D.C.",
+        "order": "305.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [
+      {
+        "id": 575,
+        "value": "Elective Affinities",
+        "order": "306.00000000000000000000"
+      }
+    ],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/132328950X",
+    "URL": ""
+  },
+  "523": {
+    "id": 523,
+    "order": "214.00000000000000000000",
+    "name": "The Metropolitan Opera",
+    "wikidata": "https://www.wikidata.org/entity/Q10583424",
+    "amp_id": "amp_organization_523",
+    "founded_in_year": "1880",
+    "comments": "",
+    "location": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/2077687-1",
+    "URL": ""
+  },
+  "524": {
+    "id": 524,
+    "order": "215.00000000000000000000",
+    "name": "Merkur",
+    "wikidata": "https://www.wikidata.org/entity/Q895736",
+    "amp_id": "amp_organization_524",
+    "founded_in_year": "1947",
+    "comments": "",
+    "location": [
+      {
+        "id": 17,
+        "value": "Berlin",
+        "order": "17.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [
+      {
+        "id": 579,
+        "value": "Shakespeares Welttheater",
+        "order": "310.00000000000000000000"
+      }
+    ],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/4473971-0",
+    "URL": ""
+  },
+  "525": {
+    "id": 525,
+    "order": "216.00000000000000000000",
+    "name": "Schoellerbank",
+    "wikidata": "https://www.wikidata.org/entity/Q1807014",
+    "amp_id": "amp_organization_525",
+    "founded_in_year": "1833",
+    "comments": "",
+    "location": [
+      {
+        "id": 1,
+        "value": "Vienna",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/414835-6",
+    "URL": ""
+  },
+  "526": {
+    "id": 526,
+    "order": "217.00000000000000000000",
+    "name": "Embassy of Greece in Austria",
+    "wikidata": "https://www.wikidata.org/entity/Q54168824",
+    "amp_id": "amp_organization_526",
+    "founded_in_year": null,
+    "comments": "",
+    "location": [
+      {
+        "id": 308,
+        "value": "Wieden",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "",
+    "URL": ""
   }
 }

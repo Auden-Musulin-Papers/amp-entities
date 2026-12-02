@@ -870,6 +870,21 @@
         "id": 573,
         "value": "The Oxford Book of Light Verse",
         "order": "304.00000000000000000000"
+      },
+      {
+        "id": 577,
+        "value": "Iceland Revisited",
+        "order": "308.00000000000000000000"
+      },
+      {
+        "id": 578,
+        "value": "Lines for Elizabeth Mayer",
+        "order": "309.00000000000000000000"
+      },
+      {
+        "id": 579,
+        "value": "Shakespeares Welttheater",
+        "order": "310.00000000000000000000"
       }
     ],
     "wikidata": "http://www.wikidata.org/entity/Q178698",
@@ -1530,6 +1545,11 @@
         "id": 813,
         "value": "person_event__813",
         "order": "409.00000000000000000000"
+      },
+      {
+        "id": 816,
+        "value": "person_event__816",
+        "order": "412.00000000000000000000"
       }
     ],
     "maiden_name": "",
@@ -2084,6 +2104,11 @@
         "id": 713,
         "value": "relationship_person_id__713",
         "order": "390.00000000000000000000"
+      },
+      {
+        "id": 720,
+        "value": "relationship_person_id__720",
+        "order": "397.00000000000000000000"
       }
     ],
     "PMB": "",
@@ -3390,6 +3415,11 @@
         "id": 564,
         "value": "Roman Elegies",
         "order": "297.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "Elective Affinities",
+        "order": "306.00000000000000000000"
       }
     ],
     "wikidata": "http://www.wikidata.org/entity/Q5879",
@@ -7310,6 +7340,11 @@
         "id": 246,
         "value": "relationship_person_id__246",
         "order": "242.00000000000000000000"
+      },
+      {
+        "id": 723,
+        "value": "relationship_person_id__723",
+        "order": "400.00000000000000000000"
       }
     ],
     "PMB": "",
@@ -10645,6 +10680,11 @@
         "id": 92,
         "value": "Joseph Weinheber (prose translation W. H. Auden and Elizabeth Mayer)",
         "order": "92.00000000000000000000"
+      },
+      {
+        "id": 575,
+        "value": "Elective Affinities",
+        "order": "306.00000000000000000000"
       }
     ],
     "wikidata": "http://www.wikidata.org/entity/Q5363177",
@@ -10661,7 +10701,18 @@
     "updated": true,
     "person_place": [],
     "person_org": [],
-    "person_person": [],
+    "person_person": [
+      {
+        "id": 716,
+        "value": "relationship_person_id__716",
+        "order": "393.00000000000000000000"
+      },
+      {
+        "id": 718,
+        "value": "relationship_person_id__718",
+        "order": "395.00000000000000000000"
+      }
+    ],
     "PMB": "",
     "gender": null,
     "needs_review": false
@@ -14050,7 +14101,13 @@
     "maiden_name": "",
     "alternative_website": "",
     "updated": false,
-    "person_place": [],
+    "person_place": [
+      {
+        "id": 314,
+        "value": "relationship_place_id__314",
+        "order": "91.00000000000000000000"
+      }
+    ],
     "person_org": [],
     "person_person": [
       {
@@ -22330,6 +22387,334 @@
     "person_place": [],
     "person_org": [],
     "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "838": {
+    "id": 838,
+    "order": "444.00000000000000000000",
+    "name": "Heller, Erich",
+    "amp_id": "amp_person_838",
+    "gnd": "https://d-nb.info/gnd/118548840",
+    "birth_year": "1911",
+    "birth_place": [],
+    "birth_day": "1911-03-27",
+    "death_year": "1990",
+    "death_place": [],
+    "death_day": "1990-11-05",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [],
+    "wikidata": "https://www.wikidata.org/entity/Q215444",
+    "Title": [
+      {
+        "id": 6725,
+        "value": "Professor:in",
+        "color": "light-gray"
+      },
+      {
+        "id": 6727,
+        "value": "Doktor:in",
+        "color": "light-green"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "839": {
+    "id": 839,
+    "order": "445.00000000000000000000",
+    "name": "Hegel, Georg Wilhelm Friedrich",
+    "amp_id": "amp_person_839",
+    "gnd": "https://d-nb.info/gnd/118547739",
+    "birth_year": "1770",
+    "birth_place": [],
+    "birth_day": "1770-08-27",
+    "death_year": "1831",
+    "death_place": [],
+    "death_day": "1831-11-14",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [],
+    "wikidata": "https://www.wikidata.org/entity/Q9235",
+    "Title": [
+      {
+        "id": 6725,
+        "value": "Professor:in",
+        "color": "light-gray"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "840": {
+    "id": 840,
+    "order": "446.00000000000000000000",
+    "name": "Macdonald, Dwight",
+    "amp_id": "amp_person_840",
+    "gnd": "https://d-nb.info/gnd/119235870",
+    "birth_year": "1906",
+    "birth_place": [],
+    "birth_day": "1906-03-24",
+    "death_year": "1982",
+    "death_place": [],
+    "death_day": "1982-12-19",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [],
+    "wikidata": "https://www.wikidata.org/entity/Q744332",
+    "Title": [],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "841": {
+    "id": 841,
+    "order": "447.00000000000000000000",
+    "name": "Bogan, Louise",
+    "amp_id": "amp_person_841",
+    "gnd": "https://d-nb.info/gnd/118659227",
+    "birth_year": "1897",
+    "birth_place": [],
+    "birth_day": "1897-08-11",
+    "death_year": "1970",
+    "death_place": [],
+    "death_day": "1970-02-04",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 575,
+        "value": "Elective Affinities",
+        "order": "306.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q516180",
+    "Title": [],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [
+      {
+        "id": 715,
+        "value": "relationship_person_id__715",
+        "order": "392.00000000000000000000"
+      }
+    ],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "842": {
+    "id": 842,
+    "order": "448.00000000000000000000",
+    "name": "Mayer, Michael G.",
+    "amp_id": "amp_person_842",
+    "gnd": "",
+    "birth_year": "1917",
+    "birth_place": [],
+    "birth_day": "1917-06-25",
+    "death_year": "2007",
+    "death_place": [],
+    "death_day": "2007-12-13",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [],
+    "wikidata": "",
+    "Title": [
+      {
+        "id": 6732,
+        "value": "Revd",
+        "color": "light-blue"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "https://www.torbertfuneral.com/obituaries/Rev-Michael-Mayer?obId=714959",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [
+      {
+        "id": 717,
+        "value": "relationship_person_id__717",
+        "order": "394.00000000000000000000"
+      }
+    ],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "844": {
+    "id": 844,
+    "order": "449.00000000000000000000",
+    "name": "Puccini, Giacomo",
+    "amp_id": "amp_person_844",
+    "gnd": "https://d-nb.info/gnd/118596942",
+    "birth_year": "1858",
+    "birth_place": [],
+    "birth_day": "1858-12-22",
+    "death_year": "1924",
+    "death_place": [],
+    "death_day": "1924-11-29",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 576,
+        "value": "Tosca",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q7311",
+    "Title": [],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "845": {
+    "id": 845,
+    "order": "450.00000000000000000000",
+    "name": "Giacosa, Giuseppe",
+    "amp_id": "amp_person_845",
+    "gnd": "https://d-nb.info/gnd/118717251",
+    "birth_year": "1847",
+    "birth_place": [],
+    "birth_day": "1847-10-21",
+    "death_year": "1906",
+    "death_place": [],
+    "death_day": "1906-09-01",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 576,
+        "value": "Tosca",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q372032",
+    "Title": [],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "846": {
+    "id": 846,
+    "order": "451.00000000000000000000",
+    "name": "Illica, Luigi",
+    "amp_id": "amp_person_846",
+    "gnd": "https://d-nb.info/gnd/119533219",
+    "birth_year": "1857",
+    "birth_place": [],
+    "birth_day": "1857-05-09",
+    "death_year": "1919",
+    "death_place": [],
+    "death_day": "1919-12-16",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 576,
+        "value": "Tosca",
+        "order": "307.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q441843",
+    "Title": [],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "847": {
+    "id": 847,
+    "order": "452.00000000000000000000",
+    "name": "Auden, Rita",
+    "amp_id": "amp_person_847",
+    "gnd": "",
+    "birth_year": "1942",
+    "birth_place": [],
+    "birth_day": "1942-08-22",
+    "death_year": "2008",
+    "death_place": [],
+    "death_day": "2008-01-03",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [],
+    "wikidata": "https://www.wikidata.org/entity/Q76123997",
+    "Title": [
+      {
+        "id": 6727,
+        "value": "Doktor:in",
+        "color": "light-green"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [
+      {
+        "id": 719,
+        "value": "relationship_person_id__719",
+        "order": "396.00000000000000000000"
+      },
+      {
+        "id": 721,
+        "value": "relationship_person_id__721",
+        "order": "398.00000000000000000000"
+      }
+    ],
     "PMB": "",
     "gender": null,
     "needs_review": false

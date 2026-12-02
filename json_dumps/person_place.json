@@ -2523,5 +2523,33 @@
     ],
     "start_date": null,
     "end_date": null
+  },
+  "314": {
+    "id": 314,
+    "order": "91.00000000000000000000",
+    "place_relationship_id": "relationship_place_id__314",
+    "source": [
+      {
+        "id": 235,
+        "value": "Mikesch, Erich",
+        "order": "233.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 34,
+        "value": "has_workplace_in",
+        "order": "34.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 813,
+        "value": "Landstraßer Hauptstraße 14",
+        "order": "485.00000000000000000000"
+      }
+    ],
+    "start_date": null,
+    "end_date": null
   }
 }

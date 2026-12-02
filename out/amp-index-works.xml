@@ -2718,6 +2718,59 @@ for any purpose, even commercially.</p>
                   <date when="1857">1857</date>
                   <lang>en</lang>
                </bibl>
+               <bibl xml:id="lit_work_id_575" type="novel">
+                  <title>Elective Affinities</title>
+                  <author ref="#amp_person_11">
+                     <persName>Goethe, Johann Wolfgang von</persName>
+                  </author>
+                  <author ref="#amp_person_157">
+                     <persName>Mayer, Elizabeth</persName>
+                  </author>
+                  <author ref="#amp_person_841">
+                     <persName>Bogan, Louise</persName>
+                  </author>
+                  <date when="1963">1963</date>
+                  <lang>en</lang>
+               </bibl>
+               <bibl xml:id="lit_work_id_576" type="opera">
+                  <title>Tosca</title>
+                  <author ref="#amp_person_844">
+                     <persName>Puccini, Giacomo</persName>
+                  </author>
+                  <author ref="#amp_person_845">
+                     <persName>Giacosa, Giuseppe</persName>
+                  </author>
+                  <author ref="#amp_person_846">
+                     <persName>Illica, Luigi</persName>
+                  </author>
+                  <date when="1898">1898</date>
+                  <lang>it</lang>
+               </bibl>
+               <bibl xml:id="lit_work_id_577" type="poem">
+                  <title>Iceland Revisited</title>
+                  <author ref="#amp_person_1">
+                     <persName>Auden, W. H.</persName>
+                  </author>
+                  <date when="1964">1964</date>
+                  <lang>en</lang>
+               </bibl>
+               <bibl xml:id="lit_work_id_578" type="poem">
+                  <title>Lines for Elizabeth Mayer</title>
+                  <author ref="#amp_person_1">
+                     <persName>Auden, W. H.</persName>
+                  </author>
+                  <date when="1964">1964</date>
+                  <lang>en</lang>
+                  <lang>de</lang>
+               </bibl>
+               <bibl xml:id="lit_work_id_579" type="essay">
+                  <title>Shakespeares Welttheater</title>
+                  <author ref="#amp_person_1">
+                     <persName>Auden, W. H.</persName>
+                  </author>
+                  <date when="1964">1964</date>
+                  <lang>de</lang>
+               </bibl>
             </listBibl>
          </div>
       </body>
