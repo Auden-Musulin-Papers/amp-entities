@@ -10705,6 +10705,11 @@
         "id": 575,
         "value": "Elective Affinities",
         "order": "306.00000000000000000000"
+      },
+      {
+        "id": 580,
+        "value": "Ein Liebling der Götter",
+        "order": "311.00000000000000000000"
       }
     ],
     "wikidata": "http://www.wikidata.org/entity/Q5363177",
@@ -22737,7 +22742,13 @@
     "alternative_website": "",
     "updated": false,
     "person_place": [],
-    "person_org": [],
+    "person_org": [
+      {
+        "id": 401,
+        "value": "person_org__401",
+        "order": "78.00000000000000000000"
+      }
+    ],
     "person_person": [
       {
         "id": 719,
@@ -22748,6 +22759,109 @@
         "id": 721,
         "value": "relationship_person_id__721",
         "order": "398.00000000000000000000"
+      },
+      {
+        "id": 725,
+        "value": "relationship_person_id__725",
+        "order": "402.00000000000000000000"
+      }
+    ],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "848": {
+    "id": 848,
+    "order": "453.00000000000000000000",
+    "name": "Bedford, Sybille",
+    "amp_id": "amp_person_848",
+    "gnd": "https://d-nb.info/gnd/124798136",
+    "birth_year": "1911",
+    "birth_place": [],
+    "birth_day": "1911-03-16",
+    "death_year": "2006",
+    "death_place": [],
+    "death_day": "2006-02-17",
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 580,
+        "value": "Ein Liebling der Götter",
+        "order": "311.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q72705",
+    "Title": [
+      {
+        "id": 6726,
+        "value": "Baronin",
+        "color": "dark-gray"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "von Schoenebeck",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [],
+    "person_org": [],
+    "person_person": [],
+    "PMB": "",
+    "gender": null,
+    "needs_review": false
+  },
+  "849": {
+    "id": 849,
+    "order": "454.00000000000000000000",
+    "name": "Mudford, Peter",
+    "amp_id": "amp_person_849",
+    "gnd": "https://d-nb.info/gnd/1205767703",
+    "birth_year": "1936",
+    "birth_place": [],
+    "birth_day": "1936-10-05",
+    "death_year": null,
+    "death_place": [],
+    "death_day": null,
+    "comment": "",
+    "fictional_or_real": null,
+    "literary_work": [
+      {
+        "id": 581,
+        "value": "Birds of a Different Plumage: A Study of British-Indian Relations from Akbar to Curzon",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q112490899",
+    "Title": [
+      {
+        "id": 6725,
+        "value": "Professor:in",
+        "color": "light-gray"
+      }
+    ],
+    "person_event": [],
+    "maiden_name": "",
+    "alternative_website": "",
+    "updated": false,
+    "person_place": [
+      {
+        "id": 315,
+        "value": "relationship_place_id__315",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "person_org": [
+      {
+        "id": 400,
+        "value": "person_org__400",
+        "order": "77.00000000000000000000"
+      }
+    ],
+    "person_person": [
+      {
+        "id": 724,
+        "value": "relationship_person_id__724",
+        "order": "401.00000000000000000000"
       }
     ],
     "PMB": "",

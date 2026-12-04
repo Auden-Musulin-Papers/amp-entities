@@ -2771,6 +2771,25 @@ for any purpose, even commercially.</p>
                   <date when="1964">1964</date>
                   <lang>de</lang>
                </bibl>
+               <bibl xml:id="lit_work_id_580" type="novel">
+                  <title>Ein Liebling der Götter</title>
+                  <author ref="#amp_person_157">
+                     <persName>Mayer, Elizabeth</persName>
+                  </author>
+                  <author ref="#amp_person_848">
+                     <persName>Bedford, Sybille</persName>
+                  </author>
+                  <date when="1965">1965</date>
+                  <lang>de</lang>
+               </bibl>
+               <bibl xml:id="lit_work_id_581" type="scholarly_work">
+                  <title>Birds of a Different Plumage: A Study of British-Indian Relations from Akbar to Curzon</title>
+                  <author ref="#amp_person_849">
+                     <persName>Mudford, Peter</persName>
+                  </author>
+                  <date when="1974">1974</date>
+                  <lang>en</lang>
+               </bibl>
             </listBibl>
          </div>
       </body>

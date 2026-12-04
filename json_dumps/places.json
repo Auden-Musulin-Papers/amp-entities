@@ -2396,6 +2396,11 @@
         "id": 352,
         "value": "Bankhaus Reuschel & Co.",
         "order": "173.00000000000000000000"
+      },
+      {
+        "id": 527,
+        "value": "Winkler-Verlag",
+        "order": "218.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -4440,6 +4445,11 @@
         "id": 517,
         "value": "Anvil Press Poetry",
         "order": "208.00000000000000000000"
+      },
+      {
+        "id": 530,
+        "value": "Collins",
+        "order": "221.00000000000000000000"
       }
     ],
     "is_part_of": [
@@ -21797,6 +21807,141 @@
         "order": "91.00000000000000000000"
       }
     ],
+    "updated_geonames": false
+  },
+  "814": {
+    "id": 814,
+    "order": "486.00000000000000000000",
+    "name": "Malet Street",
+    "amp_id": "amp_place_id_814",
+    "geonames_id": "",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [
+      {
+        "id": 528,
+        "value": "Birkbeck, University of London",
+        "order": "219.00000000000000000000"
+      }
+    ],
+    "is_part_of": [
+      {
+        "id": 56,
+        "value": "London",
+        "order": "56.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q3281881",
+    "gnd": "",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [
+      {
+        "id": 315,
+        "value": "relationship_place_id__315",
+        "order": "92.00000000000000000000"
+      }
+    ],
+    "updated_geonames": false
+  },
+  "815": {
+    "id": 815,
+    "order": "487.00000000000000000000",
+    "name": "Rochester, Minnesota",
+    "amp_id": "amp_place_id_815",
+    "geonames_id": "https://sws.geonames.org/5043473",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [
+      {
+        "id": 529,
+        "value": "Mayo Clinic",
+        "order": "220.00000000000000000000"
+      }
+    ],
+    "is_part_of": [
+      {
+        "id": 816,
+        "value": "Midwestern United States",
+        "order": "488.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q486479",
+    "gnd": "https://d-nb.info/gnd/4203724-4",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [],
+    "updated_geonames": false
+  },
+  "816": {
+    "id": 816,
+    "order": "488.00000000000000000000",
+    "name": "Midwestern United States",
+    "amp_id": "amp_place_id_816",
+    "geonames_id": "https://sws.geonames.org/11887750",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [],
+    "is_part_of": [
+      {
+        "id": 15,
+        "value": "United States of America",
+        "order": "15.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q186545",
+    "gnd": "https://d-nb.info/gnd/4074909-5",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [],
     "updated_geonames": false
   }
 }

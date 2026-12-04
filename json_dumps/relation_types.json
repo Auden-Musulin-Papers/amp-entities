@@ -825,6 +825,16 @@
         "id": 639,
         "value": "relationship_person_id__639",
         "order": "379.00000000000000000000"
+      },
+      {
+        "id": 724,
+        "value": "relationship_person_id__724",
+        "order": "401.00000000000000000000"
+      },
+      {
+        "id": 725,
+        "value": "relationship_person_id__725",
+        "order": "402.00000000000000000000"
       }
     ],
     "URI": ""
@@ -3468,6 +3478,21 @@
         "id": 813,
         "value": "Landstraßer Hauptstraße 14",
         "order": "485.00000000000000000000"
+      },
+      {
+        "id": 814,
+        "value": "Malet Street",
+        "order": "486.00000000000000000000"
+      },
+      {
+        "id": 815,
+        "value": "Rochester, Minnesota",
+        "order": "487.00000000000000000000"
+      },
+      {
+        "id": 816,
+        "value": "Midwestern United States",
+        "order": "488.00000000000000000000"
       }
     ],
     "person_place": [],
@@ -3769,6 +3794,11 @@
         "id": 298,
         "value": "person_org__298",
         "order": "71.00000000000000000000"
+      },
+      {
+        "id": 401,
+        "value": "person_org__401",
+        "order": "78.00000000000000000000"
       }
     ],
     "person_person": [
@@ -7051,6 +7081,11 @@
         "id": 314,
         "value": "relationship_place_id__314",
         "order": "91.00000000000000000000"
+      },
+      {
+        "id": 315,
+        "value": "relationship_place_id__315",
+        "order": "92.00000000000000000000"
       }
     ],
     "person_event": [],
@@ -7227,6 +7262,11 @@
         "id": 398,
         "value": "person_org__398",
         "order": "75.00000000000000000000"
+      },
+      {
+        "id": 400,
+        "value": "person_org__400",
+        "order": "77.00000000000000000000"
       }
     ],
     "person_person": [

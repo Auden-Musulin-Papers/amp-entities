@@ -6453,6 +6453,34 @@ for any purpose, even commercially.</p>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/1068845015</idno>
                   <note/>
                </place>
+               <place xml:id="amp_place_id_814">
+                  <placeName>Malet Street</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_56">London</placeName>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q3281881</idno>
+                  <note/>
+               </place>
+               <place xml:id="amp_place_id_815">
+                  <placeName>Rochester, Minnesota</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_816">Midwestern United States</placeName>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/5043473/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q486479</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4203724-4</idno>
+                  <note/>
+               </place>
+               <place xml:id="amp_place_id_816">
+                  <placeName>Midwestern United States</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_15">United States of America</placeName>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/11887750/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q186545</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4074909-5</idno>
+                  <note/>
+               </place>
             </listPlace>
          </div>
       </body>

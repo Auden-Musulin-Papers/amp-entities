@@ -2393,6 +2393,46 @@ for any purpose, even commercially.</p>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q54168824</idno>
                   <note/>
                </org>
+               <org xml:id="amp_organization_527">
+                  <orgName>Winkler-Verlag</orgName>
+                  <desc>Was founded in year <date from-iso="1945-01-01">1945</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_26">Munich</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>48.13743, 11.57549</geo>
+                  </location>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_528">
+                  <orgName>Birkbeck, University of London</orgName>
+                  <desc>Was founded in year <date from-iso="1823-01-01">1823</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_814">Malet Street</placeName>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q375606</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_529">
+                  <orgName>Mayo Clinic</orgName>
+                  <desc>Was founded in year <date from-iso="1889-01-01">1889</date>.</desc>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_815">Rochester, Minnesota</placeName>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q1130172</idno>
+                  <note/>
+               </org>
+               <org xml:id="amp_organization_530">
+                  <orgName>Collins</orgName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_56">London</placeName>
+                  </location>
+                  <location type="coords">
+                     <geo>51.50853, -0.12574</geo>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q114731293</idno>
+                  <note/>
+               </org>
             </listOrg>
          </div>
       </body>

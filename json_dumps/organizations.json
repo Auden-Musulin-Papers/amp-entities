@@ -5881,5 +5881,117 @@
     "person_org": [],
     "gnd": "",
     "URL": ""
+  },
+  "527": {
+    "id": 527,
+    "order": "218.00000000000000000000",
+    "name": "Winkler-Verlag",
+    "wikidata": "",
+    "amp_id": "amp_organization_527",
+    "founded_in_year": "1945",
+    "comments": "",
+    "location": [
+      {
+        "id": 26,
+        "value": "Munich",
+        "order": "26.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [
+      {
+        "id": 580,
+        "value": "Ein Liebling der Götter",
+        "order": "311.00000000000000000000"
+      }
+    ],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/26453-2",
+    "URL": ""
+  },
+  "528": {
+    "id": 528,
+    "order": "219.00000000000000000000",
+    "name": "Birkbeck, University of London",
+    "wikidata": "https://www.wikidata.org/entity/Q375606",
+    "amp_id": "amp_organization_528",
+    "founded_in_year": "1823",
+    "comments": "",
+    "location": [
+      {
+        "id": 814,
+        "value": "Malet Street",
+        "order": "486.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [
+      {
+        "id": 400,
+        "value": "person_org__400",
+        "order": "77.00000000000000000000"
+      }
+    ],
+    "gnd": "https://d-nb.info/gnd/1015698-7",
+    "URL": ""
+  },
+  "529": {
+    "id": 529,
+    "order": "220.00000000000000000000",
+    "name": "Mayo Clinic",
+    "wikidata": "https://www.wikidata.org/entity/Q1130172",
+    "amp_id": "amp_organization_529",
+    "founded_in_year": "1889",
+    "comments": "",
+    "location": [
+      {
+        "id": 815,
+        "value": "Rochester, Minnesota",
+        "order": "487.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [],
+    "org_event": [],
+    "person_org": [
+      {
+        "id": 401,
+        "value": "person_org__401",
+        "order": "78.00000000000000000000"
+      }
+    ],
+    "gnd": "https://d-nb.info/gnd/30729-4",
+    "URL": ""
+  },
+  "530": {
+    "id": 530,
+    "order": "221.00000000000000000000",
+    "name": "Collins",
+    "wikidata": "https://www.wikidata.org/entity/Q114731293",
+    "amp_id": "amp_organization_530",
+    "founded_in_year": null,
+    "comments": "",
+    "location": [
+      {
+        "id": 56,
+        "value": "London",
+        "order": "56.00000000000000000000"
+      }
+    ],
+    "part_of": [],
+    "literary_works": [
+      {
+        "id": 581,
+        "value": "Birds of a Different Plumage: A Study of British-Indian Relations from Akbar to Curzon",
+        "order": "312.00000000000000000000"
+      }
+    ],
+    "org_event": [],
+    "person_org": [],
+    "gnd": "https://d-nb.info/gnd/16039164-7",
+    "URL": ""
   }
 }
