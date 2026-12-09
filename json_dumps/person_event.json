@@ -9750,5 +9750,109 @@
         "order": "28.00000000000000000000"
       }
     ]
+  },
+  "830": {
+    "id": 830,
+    "order": "426.00000000000000000000",
+    "amp_id": "person_event__830",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 537,
+        "value": "Letter Hugo Kurka to W. H. Auden 1967-03-28--1967-04-05",
+        "order": "183.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "831": {
+    "id": 831,
+    "order": "427.00000000000000000000",
+    "amp_id": "person_event__831",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 537,
+        "value": "Letter Hugo Kurka to W. H. Auden 1967-03-28--1967-04-05",
+        "order": "183.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "832": {
+    "id": 832,
+    "order": "428.00000000000000000000",
+    "amp_id": "person_event__832",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 538,
+        "value": "Telegram Chester Kallman to W. H. Auden 1907-02-21",
+        "order": "184.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "833": {
+    "id": 833,
+    "order": "429.00000000000000000000",
+    "amp_id": "person_event__833",
+    "source": [
+      {
+        "id": 4,
+        "value": "Kallman, Chester",
+        "order": "4.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 538,
+        "value": "Telegram Chester Kallman to W. H. Auden 1907-02-21",
+        "order": "184.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
   }
 }

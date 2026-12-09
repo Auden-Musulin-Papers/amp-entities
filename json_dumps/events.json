@@ -8602,5 +8602,115 @@
     "part_of": [],
     "revised": true,
     "needs_review": false
+  },
+  "537": {
+    "id": 537,
+    "order": "183.00000000000000000000",
+    "name": "Letter Hugo Kurka to W. H. Auden 1967-03-28--1967-04-05",
+    "amp_id": "amp_event_id_537",
+    "place_of_event": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23831,
+        "value": "correspondence",
+        "color": "dark-purple"
+      }
+    ],
+    "start_date": "1967-03-28",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 830,
+        "value": "person_event__830",
+        "order": "426.00000000000000000000"
+      },
+      {
+        "id": 831,
+        "value": "person_event__831",
+        "order": "427.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1967-04-05",
+    "evidence": {
+      "id": 12189,
+      "value": "internal",
+      "color": "blue"
+    },
+    "has_sub_type": {
+      "id": 23673,
+      "value": "private",
+      "color": "dark-green"
+    },
+    "status": {
+      "id": 12194,
+      "value": "happened",
+      "color": "dark-green"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": true,
+    "needs_review": false
+  },
+  "538": {
+    "id": 538,
+    "order": "184.00000000000000000000",
+    "name": "Telegram Chester Kallman to W. H. Auden 1907-02-21",
+    "amp_id": "amp_event_id_538",
+    "place_of_event": [
+      {
+        "id": 28,
+        "value": "New York City",
+        "order": "28.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 23831,
+        "value": "correspondence",
+        "color": "dark-purple"
+      }
+    ],
+    "start_date": "1907-02-21",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 832,
+        "value": "person_event__832",
+        "order": "428.00000000000000000000"
+      },
+      {
+        "id": 833,
+        "value": "person_event__833",
+        "order": "429.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1907-02-21",
+    "evidence": {
+      "id": 12189,
+      "value": "internal",
+      "color": "blue"
+    },
+    "has_sub_type": {
+      "id": 23673,
+      "value": "private",
+      "color": "dark-green"
+    },
+    "status": {
+      "id": 12194,
+      "value": "happened",
+      "color": "dark-green"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": true,
+    "needs_review": false
   }
 }
