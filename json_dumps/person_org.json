@@ -2182,5 +2182,33 @@
     ],
     "start_date": null,
     "end_date": null
+  },
+  "402": {
+    "id": 402,
+    "order": "79.00000000000000000000",
+    "person_org": "person_org__402",
+    "source": [
+      {
+        "id": 850,
+        "value": "Vranitzky, Franz",
+        "order": "455.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 161,
+        "value": "Bundesministerium für Finanzen (Federal Ministry of Finance)",
+        "order": "142.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 35,
+        "value": "is_employee_of",
+        "order": "35.00000000000000000000"
+      }
+    ],
+    "start_date": null,
+    "end_date": null
   }
 }

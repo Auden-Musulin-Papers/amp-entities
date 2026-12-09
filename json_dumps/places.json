@@ -22014,5 +22014,56 @@
       }
     ],
     "updated_geonames": false
+  },
+  "818": {
+    "id": 818,
+    "order": "490.00000000000000000000",
+    "name": "Himmelpfortgasse 8",
+    "amp_id": "amp_place_id_818",
+    "geonames_id": "",
+    "birth_place": [],
+    "death_place": [],
+    "google_maps_coordinates": "",
+    "comments": "",
+    "organizations": [
+      {
+        "id": 161,
+        "value": "Bundesministerium für Finanzen (Federal Ministry of Finance)",
+        "order": "142.00000000000000000000"
+      }
+    ],
+    "is_part_of": [
+      {
+        "id": 552,
+        "value": "Innere Stadt (first district of Vienna)",
+        "order": "451.00000000000000000000"
+      }
+    ],
+    "relation_types": [
+      {
+        "id": 16,
+        "value": "is_part_of",
+        "order": "16.00000000000000000000"
+      }
+    ],
+    "wikidata": "https://www.wikidata.org/entity/Q20796779",
+    "gnd": "https://d-nb.info/gnd/4673235-4",
+    "geonames_coordinates": "",
+    "place_type": "",
+    "country": "",
+    "country_code": "",
+    "place_type_class": "",
+    "updated": false,
+    "events": [],
+    "alternative_link": "",
+    "same_as": [],
+    "person_place": [
+      {
+        "id": 317,
+        "value": "relationship_place_id__317",
+        "order": "94.00000000000000000000"
+      }
+    ],
+    "updated_geonames": false
   }
 }

@@ -3810,6 +3810,11 @@
         "id": 1,
         "value": "Vienna",
         "order": "1.00000000000000000000"
+      },
+      {
+        "id": 818,
+        "value": "Himmelpfortgasse 8",
+        "order": "490.00000000000000000000"
       }
     ],
     "part_of": [],
@@ -3821,7 +3826,13 @@
         "order": "25.00000000000000000000"
       }
     ],
-    "person_org": [],
+    "person_org": [
+      {
+        "id": 402,
+        "value": "person_org__402",
+        "order": "79.00000000000000000000"
+      }
+    ],
     "gnd": "https://d-nb.info/gnd/39544-4",
     "URL": ""
   },

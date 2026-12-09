@@ -6491,6 +6491,15 @@ for any purpose, even commercially.</p>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4010487-4</idno>
                   <note/>
                </place>
+               <place xml:id="amp_place_id_818">
+                  <placeName>Himmelpfortgasse 8</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_552">Innere Stadt (first district of Vienna)</placeName>
+                  </location>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q20796779</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4673235-4</idno>
+                  <note/>
+               </place>
             </listPlace>
          </div>
       </body>
