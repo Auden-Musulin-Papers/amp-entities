@@ -2579,5 +2579,33 @@
     ],
     "start_date": null,
     "end_date": null
+  },
+  "316": {
+    "id": 316,
+    "order": "93.00000000000000000000",
+    "place_relationship_id": "relationship_place_id__316",
+    "source": [
+      {
+        "id": 256,
+        "value": "Becker, Eva Hermine",
+        "order": "253.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 27,
+        "value": "is_resident_of",
+        "order": "27.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 817,
+        "value": "Connecticut",
+        "order": "489.00000000000000000000"
+      }
+    ],
+    "start_date": null,
+    "end_date": null
   }
 }

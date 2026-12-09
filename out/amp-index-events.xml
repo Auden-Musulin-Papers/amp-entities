@@ -1970,9 +1970,6 @@ for any purpose, even commercially.</p>
                      </place>
                   </listPlace>
                </event>
-               <event xml:id="amp_event_id_114">
-                  <label>"Vorlesungsreise"</label>
-               </event>
                <event xml:id="amp_event_id_115" notBefore-iso="1970-03-01" notAfter-iso="1970-03-01" type="historic">
                   <label>1970 Austrian legislative election</label>
                   <idno type="URI" subtype="WIKIDATA">http://www.wikidata.org/entity/Q680680</idno>
@@ -3121,8 +3118,8 @@ for any purpose, even commercially.</p>
                      </place>
                   </listPlace>
                </event>
-               <event xml:id="amp_event_id_531" notBefore-iso="1967-01-24" notAfter-iso="1967-02-03" type="meeting" subtype="private">
-                  <label>Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03</label>
+               <event xml:id="amp_event_id_531" notBefore-iso="1967-01-24" notAfter-iso="1967-02-04" type="meeting" subtype="private">
+                  <label>Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-04</label>
                   <listPerson>
                      <person sameAs="amp_person_1" role="is_activeparticipant_in">
                         <persName>Auden, W. H.</persName>
@@ -3178,6 +3175,60 @@ for any purpose, even commercially.</p>
                         <location type="coords">
                            <geo>48.20849, 16.37208</geo>
                         </location>
+                     </place>
+                  </listPlace>
+               </event>
+               <event xml:id="amp_event_id_534" notBefore-iso="1966-11-09" notAfter-iso="1966-11-14" type="correspondence" subtype="private">
+                  <label>Letter Hugo Kurka to W. H. Auden 1966-11-09--1966-11-14</label>
+                  <listPerson>
+                     <person sameAs="amp_person_107" role="is_activeparticipant_in">
+                        <persName>Kurka, Hugo</persName>
+                     </person>
+                     <person sameAs="amp_person_1" role="is_activeparticipant_in">
+                        <persName>Auden, W. H.</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place sameAs="amp_place_id_28" type="location" subtype="is_event_location">
+                        <placeName>New York City</placeName>
+                        <location type="coords">
+                           <geo>40.71427, -74.00597</geo>
+                        </location>
+                     </place>
+                  </listPlace>
+               </event>
+               <event xml:id="amp_event_id_535" notBefore-iso="1967-02-07" notAfter-iso="1967-03-18" type="travel" subtype="professional">
+                  <label>Lecture tour W. H. Auden 1967-02-07--1967-03-18</label>
+                  <listPerson>
+                     <person sameAs="amp_person_1" role="is_activeparticipant_in">
+                        <persName>Auden, W. H.</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place sameAs="amp_place_id_15" type="location" subtype="is_event_location">
+                        <placeName>United States of America</placeName>
+                        <location type="coords">
+                           <geo>39.76, -98.5</geo>
+                        </location>
+                     </place>
+                  </listPlace>
+               </event>
+               <event xml:id="amp_event_id_536" notBefore-iso="1967-02-04" notAfter-iso="1967-02-11" type="meeting">
+                  <label>Stay Christa Kurka and Hugo Kurka with Eva Becker in Connecticut 1967-02-04--1967-02-11</label>
+                  <listPerson>
+                     <person sameAs="amp_person_240" role="is_activeparticipant_in">
+                        <persName>Kurka, Christa</persName>
+                     </person>
+                     <person sameAs="amp_person_107" role="is_activeparticipant_in">
+                        <persName>Kurka, Hugo</persName>
+                     </person>
+                     <person sameAs="amp_person_256" role="is_activeparticipant_in">
+                        <persName>Becker, Eva Hermine</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place sameAs="amp_place_id_817" type="location" subtype="is_event_location">
+                        <placeName>Connecticut</placeName>
                      </place>
                   </listPlace>
                </event>

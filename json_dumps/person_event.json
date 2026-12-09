@@ -9427,7 +9427,7 @@
     "target": [
       {
         "id": 531,
-        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-04",
         "order": "177.00000000000000000000"
       }
     ],
@@ -9453,7 +9453,7 @@
     "target": [
       {
         "id": 531,
-        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-04",
         "order": "177.00000000000000000000"
       }
     ],
@@ -9479,7 +9479,7 @@
     "target": [
       {
         "id": 531,
-        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-03",
+        "value": "Stay Christa Kurka and Hugo Kurka with W. H. Auden in New York City 1967-01-24--1967-02-04",
         "order": "177.00000000000000000000"
       }
     ],
@@ -9585,6 +9585,162 @@
         "id": 533,
         "value": "Arrival Christa Kurka and Hugo Kurka in Vienna from New York City 1967-02-15",
         "order": "179.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "824": {
+    "id": 824,
+    "order": "420.00000000000000000000",
+    "amp_id": "person_event__824",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 534,
+        "value": "Letter Hugo Kurka to W. H. Auden 1966-11-09--1966-11-14",
+        "order": "180.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "825": {
+    "id": 825,
+    "order": "421.00000000000000000000",
+    "amp_id": "person_event__825",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 534,
+        "value": "Letter Hugo Kurka to W. H. Auden 1966-11-09--1966-11-14",
+        "order": "180.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "826": {
+    "id": 826,
+    "order": "422.00000000000000000000",
+    "amp_id": "person_event__826",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 535,
+        "value": "Lecture tour W. H. Auden 1967-02-07--1967-03-18",
+        "order": "181.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "827": {
+    "id": 827,
+    "order": "423.00000000000000000000",
+    "amp_id": "person_event__827",
+    "source": [
+      {
+        "id": 240,
+        "value": "Kurka, Christa",
+        "order": "238.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 536,
+        "value": "Stay Christa Kurka and Hugo Kurka with Eva Becker in Connecticut 1967-02-04--1967-02-11",
+        "order": "182.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "828": {
+    "id": 828,
+    "order": "424.00000000000000000000",
+    "amp_id": "person_event__828",
+    "source": [
+      {
+        "id": 107,
+        "value": "Kurka, Hugo",
+        "order": "107.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 536,
+        "value": "Stay Christa Kurka and Hugo Kurka with Eva Becker in Connecticut 1967-02-04--1967-02-11",
+        "order": "182.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 28,
+        "value": "is_activeparticipant_in",
+        "order": "28.00000000000000000000"
+      }
+    ]
+  },
+  "829": {
+    "id": 829,
+    "order": "425.00000000000000000000",
+    "amp_id": "person_event__829",
+    "source": [
+      {
+        "id": 256,
+        "value": "Becker, Eva Hermine",
+        "order": "253.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 536,
+        "value": "Stay Christa Kurka and Hugo Kurka with Eva Becker in Connecticut 1967-02-04--1967-02-11",
+        "order": "182.00000000000000000000"
       }
     ],
     "relation_type_object": [

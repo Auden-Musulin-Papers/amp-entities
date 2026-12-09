@@ -1555,6 +1555,16 @@
         "id": 817,
         "value": "person_event__817",
         "order": "413.00000000000000000000"
+      },
+      {
+        "id": 825,
+        "value": "person_event__825",
+        "order": "421.00000000000000000000"
+      },
+      {
+        "id": 826,
+        "value": "person_event__826",
+        "order": "422.00000000000000000000"
       }
     ],
     "maiden_name": "",
@@ -8441,6 +8451,16 @@
         "id": 822,
         "value": "person_event__822",
         "order": "418.00000000000000000000"
+      },
+      {
+        "id": 824,
+        "value": "person_event__824",
+        "order": "420.00000000000000000000"
+      },
+      {
+        "id": 828,
+        "value": "person_event__828",
+        "order": "424.00000000000000000000"
       }
     ],
     "maiden_name": null,
@@ -14316,6 +14336,11 @@
         "id": 823,
         "value": "person_event__823",
         "order": "419.00000000000000000000"
+      },
+      {
+        "id": 827,
+        "value": "person_event__827",
+        "order": "423.00000000000000000000"
       }
     ],
     "maiden_name": "",
@@ -14910,11 +14935,23 @@
     "literary_work": [],
     "wikidata": "",
     "Title": [],
-    "person_event": [],
+    "person_event": [
+      {
+        "id": 829,
+        "value": "person_event__829",
+        "order": "425.00000000000000000000"
+      }
+    ],
     "maiden_name": "",
     "alternative_website": "https://oilcity.news/obituaries/2022/06/30/obituaries-johnson-becker-smith/",
     "updated": false,
-    "person_place": [],
+    "person_place": [
+      {
+        "id": 316,
+        "value": "relationship_place_id__316",
+        "order": "93.00000000000000000000"
+      }
+    ],
     "person_org": [],
     "person_person": [
       {

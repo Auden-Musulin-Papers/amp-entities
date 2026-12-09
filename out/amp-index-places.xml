@@ -6481,6 +6481,16 @@ for any purpose, even commercially.</p>
                   <idno type="URI" subtype="GND">https://d-nb.info/gnd/4074909-5</idno>
                   <note/>
                </place>
+               <place xml:id="amp_place_id_817">
+                  <placeName>Connecticut</placeName>
+                  <location type="located_in_place">
+                     <placeName key="amp_place_id_15">United States of America</placeName>
+                  </location>
+                  <idno type="URI" subtype="GEONAMES">https://sws.geonames.org/4831725/</idno>
+                  <idno type="URI" subtype="WIKIDATA">https://www.wikidata.org/entity/Q779</idno>
+                  <idno type="URI" subtype="GND">https://d-nb.info/gnd/4010487-4</idno>
+                  <note/>
+               </place>
             </listPlace>
          </div>
       </body>
