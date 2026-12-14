@@ -8712,5 +8712,47 @@
     "part_of": [],
     "revised": true,
     "needs_review": false
+  },
+  "539": {
+    "id": 539,
+    "order": "185.00000000000000000000",
+    "name": "Lecture W. H. Auden \"Freedom and Necessity in the Arts\" 1970-06-14",
+    "amp_id": "amp_event_id_539",
+    "place_of_event": [
+      {
+        "id": 47,
+        "value": "Neulengbach",
+        "order": "47.00000000000000000000"
+      }
+    ],
+    "has_type": [
+      {
+        "id": 6734,
+        "value": "professional",
+        "color": "dark-red"
+      }
+    ],
+    "start_date": "1970-06-14",
+    "wikidata": "",
+    "person_event": [
+      {
+        "id": 834,
+        "value": "person_event__834",
+        "order": "430.00000000000000000000"
+      }
+    ],
+    "Comments": "",
+    "end_date": "1970-06-14",
+    "evidence": null,
+    "has_sub_type": null,
+    "status": {
+      "id": 12194,
+      "value": "happened",
+      "color": "dark-green"
+    },
+    "org_event": [],
+    "part_of": [],
+    "revised": false,
+    "needs_review": false
   }
 }

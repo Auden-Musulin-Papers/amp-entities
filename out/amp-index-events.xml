@@ -3270,6 +3270,22 @@ for any purpose, even commercially.</p>
                      </place>
                   </listPlace>
                </event>
+               <event xml:id="amp_event_id_539" notBefore-iso="1970-06-14" notAfter-iso="1970-06-14" type="professional">
+                  <label>Lecture W. H. Auden "Freedom and Necessity in the Arts" 1970-06-14</label>
+                  <listPerson>
+                     <person sameAs="amp_person_1" role="is_speaker_in">
+                        <persName>Auden, W. H.</persName>
+                     </person>
+                  </listPerson>
+                  <listPlace>
+                     <place sameAs="amp_place_id_47" type="location" subtype="is_event_location">
+                        <placeName>Neulengbach</placeName>
+                        <location type="coords">
+                           <geo>48.19745, 15.90219</geo>
+                        </location>
+                     </place>
+                  </listPlace>
+               </event>
             </listEvent>
          </div>
       </body>

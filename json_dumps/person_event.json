@@ -9854,5 +9854,31 @@
         "order": "28.00000000000000000000"
       }
     ]
+  },
+  "834": {
+    "id": 834,
+    "order": "430.00000000000000000000",
+    "amp_id": "person_event__834",
+    "source": [
+      {
+        "id": 1,
+        "value": "Auden, W. H.",
+        "order": "1.00000000000000000000"
+      }
+    ],
+    "target": [
+      {
+        "id": 539,
+        "value": "Lecture W. H. Auden \"Freedom and Necessity in the Arts\" 1970-06-14",
+        "order": "185.00000000000000000000"
+      }
+    ],
+    "relation_type_object": [
+      {
+        "id": 29,
+        "value": "is_speaker_in",
+        "order": "29.00000000000000000000"
+      }
+    ]
   }
 }
